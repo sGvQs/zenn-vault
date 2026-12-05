@@ -67,10 +67,10 @@
 2. 投稿と確認までをCI/CDで回せるようにする（GitHub連携またはGitHub Actions経由）
 3. そのため、記事ではない管理用mdの置き方に気をつける
 
-管理方針（Museの整理）:
-- ~/Vaults/zenn（GitHub: sGvQs/zenn-vault、public）は管理用。計画・材料・下書きの検討はここ
-- Zennに接続する投稿用リポジトリは分ける。投稿用には `articles/` に記事だけを置き、管理用mdは入れない
-- 下書きが記事として固まったら、投稿用リポジトリへ移す
+管理方針（2026-12-05 本人決定で変更）:
+- 投稿用にリポジトリやブランチは分けない。~/Vaults/zenn（GitHub: sGvQs/zenn-vault、public）で管理も投稿も行う
+- 記事は `articles/` に置く。管理用mdは同じリポジトリに同居させる（Zennが読むのは `articles/` だけ）
+- 作業は writing ブランチ、公開は main へマージする形にする
 
 ## 本人の判断待ち（議論で残った3点）
 
